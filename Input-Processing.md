@@ -1,4 +1,4 @@
-# Create ActivitySim Inputs {.tabset}
+# Create ActivitySim Inputs
 - script location: scripts/data_prep/create_activitysim_inputs.py
 - data dictionary reference: [BayAreaMetro/modeling-website](https://github.com/BayAreaMetro/modeling-website/wiki/DataDictionary), [ActivitySim DataSChema](https://activitysim.github.io/activitysim/v1.2.0/howitworks.html?highlight=pagecat#data-tables)
 - household/person/land use data for AvtivitySim
