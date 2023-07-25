@@ -1,16 +1,7 @@
-## Households
 - date: "2023-07-20"
-- file location: U:\\workspace\\activitysim_inputs\\data_raw\\MAZ
-- columns: ['BLDGSZ', 'HHID', 'HHT', 'NOC', 'PERSONS', 'PUMA5', 'SERIALNO', 'TAZ',
-       'TENURE', 'UNITTYPE', 'VEHICL', 'bucketBin', 'h0511', 'h1215', 'h1617',
-       'h1824', 'h2534', 'h3549', 'h5064', 'h6579', 'h80up', 'hNOCcat',
-       'hadkids', 'hadnwst', 'hadwpst', 'hinccat1', 'hinccat2', 'hmultiunit',
-       'hownrent', 'hsizecat', 'htypdwel', 'hunittype', 'hwrkrcat', 'income',
-       'workers', 'MAZ', 'is_mf', 'hhagecat', 'hfamily', 'h0004', 'hwork_f',
-       'hwork_p', 'huniv', 'hnwork', 'hretire', 'hpresch', 'hschpred',
-       'hschdriv', 'originalPUMA']
-       
-### Households data dictionary
+- file location: U:\\workspace\\activitysim_inputs\\data_raw\\MAZ      
+
+# Households data dictionary
 - **BLDGSZ**: Home dwelling type?
 - **HHID**
 - **HHT**: Household types - defined by the Census Bureau and used in ACS table B11001.
