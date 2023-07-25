@@ -1,4 +1,3 @@
-- date: "2023-07-20"
 - file location: U:\\workspace\\activitysim_inputs\\data_raw\\MAZ      
 
 # Households data dictionary
