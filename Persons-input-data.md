@@ -40,18 +40,3 @@
 - **pagecat**
 - **padkid**
 
-
-## Land Use
-- date: "2023-07-20"
-- file location: U:\\workspace\\activitysim_inputs\\data_raw\\MAZ
-- columns: ['AGE0004', 'AGE0519', 'AGE2044', 'AGE4564', 'AGE65P', 'AGREMPN',
-            'CIACRE', 'COLLFTE', 'COLLPTE', 'COUNTY', 'DISTRICT', 'EMPRES',
-            'FPSEMPN', 'HEREMPN', 'HHINCQ1', 'HHINCQ2', 'HHINCQ3', 'HHINCQ4',
-            'HHPOP', 'HSENROLL', 'MFDU', 'MWTEMPN', 'OPRKCST', 'OTHEMPN', 'PRKCST',
-            'RESACRE', 'RETEMPN', 'SD', 'SFDU', 'SHPOP62P', 'TAZ', 'TERMINAL',
-            'TOPOLOGY', 'TOTACRE', 'TOTEMP', 'TOTHH', 'TOTPOP', 'ZERO', 'area_type',
-            'gqpop', 'hhlds', 'sftaz', 'MAZ', 'GSENROLL', 'transit_score',
-            'transit_score_scaled', 'sfunits', 'mfunits', 'percent_mf',
-            'mixed_use2_1', 'density_index', 'buff_density_index', 'density',
-            'mixed_use3_1', 'hh_1', 'emptot_1', 'hh_2', 'emptot_2',
-            'access_dist_transit']
