@@ -1,5 +1,5 @@
-Definitions of variables for input files
-# Create ActivitySim Inputs
+# Definitions of variables for input files
+
 - data processing script location: [create_activitysim_inputs.py](https://github.com/psrc/psrc_activitysim/blob/main/scripts/data_prep/create_activitysim_inputs.py)
 - data dictionary reference: [BayAreaMetro/modeling-website](https://github.com/BayAreaMetro/modeling-website/wiki/DataDictionary), [ActivitySim DataSChema](https://activitysim.github.io/activitysim/v1.2.0/howitworks.html?highlight=pagecat#data-tables)
 - households
