@@ -1,3 +1,7 @@
+[Home](https://github.com/psrc/psrc_activitysim/wiki)>
+[Data Dictionary for PSRC ActivitySim](https://github.com/psrc/psrc_activitysim/wiki/Data-Dictionary-for-PSRC-ActivitySim)>
+[Households input data](https://github.com/psrc/psrc_activitysim/wiki/Households-input-data)
+
 - file location: U:\\workspace\\activitysim_inputs\\data_raw\\MAZ      
 
 # Households data dictionary
