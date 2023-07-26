@@ -1,3 +1,6 @@
+[Home](https://github.com/psrc/psrc_activitysim/wiki)\\
+[Data Dictionary for PSRC ActivitySim](https://github.com/psrc/psrc_activitysim/wiki/Data-Dictionary-for-PSRC-ActivitySim)
+
 # Definitions of variables for input files
 
 - data processing script location: [create_activitysim_inputs.py](https://github.com/psrc/psrc_activitysim/blob/main/scripts/data_prep/create_activitysim_inputs.py)
