@@ -42,11 +42,11 @@
 - **area_type**: density? Area type designation? ("AREATYPE" in mtc)
 - **gqpop**: Population living in non-institutional group quarters rather than households ("GQPOP" in mtc)
 - **hhlds**: Repeat of the TOTHH variable with a different name for software compatibility
-- **sftaz**
+- **sftaz**: Repeat of the ZONE variable with a different name for software compatibility
 - **MAZ**
 - **GSENROLL**: students: grade school
-- **transit_score**
-- **transit_score_scaled**
+- **transit_score**?
+- **transit_score_scaled**?
 - **sfunits**
 - **mfunits**
 - **percent_mf**
