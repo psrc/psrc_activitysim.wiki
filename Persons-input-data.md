@@ -41,6 +41,6 @@
 - **MSP'**: Married Spouse Present Recode
 - **POVERTY**: Person's Poverty Status
 - **EARNS**: Person's Total Earnings
-- **pagecat**
-- **padkid**
+- **pagecat**: Age category
+- **padkid**: Person is adult kid living at home
 
