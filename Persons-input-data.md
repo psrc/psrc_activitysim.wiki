@@ -5,8 +5,8 @@
 - file location: U:\\workspace\\activitysim_inputs\\data_raw\\MAZ
 ### Persons data dictionary
 
-- **PERID**
-- **PNUM**
+- **PERID**: Unique person ID number
+- **PNUM**: Person number unique to the household
 - **age**
 - **household_id**
 - **pemploy**:
@@ -31,9 +31,9 @@
     + 1: Male
     + 2: Female
     + -1: Missing
-- **RELATE**
+- **RELATE**: Relationship to householder
 - **ESR**: Employment Status Recode
-- **GRADE**: School Enrollment: Grade Level Attending
+- **GRADE**: Grade of students or children under 3
 - **PAUG**: Augmented Person Flag
 - **DDP**: Augmented Person Flag
 - **WEEKS**: Weeks Worked
