@@ -35,9 +35,9 @@
 - **TAZ**
 - **TENURE**
 - **UNITTYPE**
-- **VEHICL**
-- **bucketBin**
-- **h0511**, **h1215**, **h1617**, **h1824**, **h2534**, **h3549**, **h5064**, **h6579**, **h80up**: Age category - number of persons in each category
+- **VEHICL**: Number of vehicles available
+- **bucketBin**: Used by the population synthesizer
+- **h0004**, **h0511**, **h1215**, **h1617**, **h1824**, **h2534**, **h3549**, **h5064**, **h6579**, **h80up**: Age category - number of persons in each category
 - **hNOCcat**: number of children category
     + 0: no children
     + 1: has children
@@ -84,7 +84,6 @@
 - **hfamily**: Household family type (HHT-based)
     + 1 - non-family household; 
     + 2 - family household
-- **h0004**
 - **hwork_f**: Household members who work full-time
 - **hwork_p**: Household members who work part-time
 - **huniv**: Household members who are university students
