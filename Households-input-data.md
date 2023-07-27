@@ -5,7 +5,18 @@
 - file location: U:\\workspace\\activitysim_inputs\\data_raw\\MAZ      
 
 # Households data dictionary
-- **BLDGSZ**: Home dwelling type?
+- **BLDGSZ**: (int) Building size\
+    *pasted from mtc*
+    + 1 - mobile home; 
+    + 2 - one-family house detached from any other house; 
+    + 3 - one-family house attached to one or more houses; 
+    + 4 - a building with 2 apartments; 
+    + 5 - a building with 3 or 4 apartments; 
+    + 6 - a building with 5 to 0 apartments; 
+    + 7 - a building with 10 to 19 apartments; 
+    + 8 - a building with 20 to 49 apartments; 
+    + 9 - a building with 50 or more apartments; 
+    + 10 - a boat, RV, van, etc.
 - **HHID**
 - **HHT**: Household types - defined by the Census Bureau and used in ACS table B11001.
     + 0: None
@@ -18,9 +29,9 @@
     + 7: Nonfamily household, female not alone
 - **NOC**: number of children
 - **PERSONS**: hhsize - number of persons
-- **PUMA5**
+- **PUMA5**: PUMA geography from which the drawn household is from (not the PUMA where the household is placed)
 - **SERIALNO**: Housing/Group Quarters (GQ) Unit Serial Number (from urbansim\\synthesizer\\gui\\data
-\\PUMS2000_Variables.csv)
+\\PUMS2000_Variables.csv)? PUMA serial number?
 - **TAZ**
 - **TENURE**
 - **UNITTYPE**
@@ -31,8 +42,8 @@
     + 0: no children
     + 1: has children
 - **hadkids**
-- **hadnwst**: student nonworker
-- **hadwpst**: student worker
+- **hadnwst**: Non-working students in the household
+- **hadwpst**: Working students in the household
 - **hinccat1**, **hinccat2**: Household income categorization, coarse (1-4) and detailed (1-9)
     + coarse (1-4)  
         - 1: -1 - 20000
@@ -53,10 +64,9 @@
     + 0: single family unit
     + 1: multifamily units
 - **hownrent**: 
+    + 0: ?
     + 1: Own
     + 2: Rent
-    + 3: Other
-    + 9: Missing
 - **hsizecat**: Houeshold size category (1, 2, 3, 4+)
 - **htypdwel**: Home dwelling type
     + 1: SFH detached
@@ -68,15 +78,19 @@
 - **workers**: number of workers
 - **MAZ**
 - **is_mf**: is multifamily units
-- **hhagecat**
-- **hfamily**
+- **hhagecat**: Head of household age category 
+    + 1 - 0 to 64 years; 
+    + 2 - 65 and older
+- **hfamily**: Household family type (HHT-based)
+    + 1 - non-family household; 
+    + 2 - family household
 - **h0004**
-- **hwork_f**
-- **hwork_p**
-- **huniv**
-- **hnwork**
-- **hretire**
-- **hpresch**
-- **hschpred**
-- **hschdriv**
-- **originalPUMA**
+- **hwork_f**: Household members who work full-time
+- **hwork_p**: Household members who work part-time
+- **huniv**: Household members who are university students
+- **hnwork**: Household members who do not work, do not attend school, and are not retired
+- **hretire**: Household members who are retired
+- **hpresch**: Pre-school age children in the household
+- **hschpred**: School age, pre-driving-age children in the household
+- **hschdriv**: School age, driving age children in the household
+- **originalPUMA**: PUMA geography from which the drawn household is from (not the PUMA where the hosuehold is placed)??
