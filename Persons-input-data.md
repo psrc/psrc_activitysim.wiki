@@ -24,9 +24,9 @@
     + 3: Non-Working Adult Age 65+
     + 4: Non-Working Adult Age <65
     + 5: University Student
-    + 6: High School Student Age 16+
+    + 6: Child Age 0-4
     + 7: Child Age 5-15
-    + 8: Child Age 0-4
+    + 8: High School Student Age 16+
 - **sex**
     + 1: Male
     + 2: Female
