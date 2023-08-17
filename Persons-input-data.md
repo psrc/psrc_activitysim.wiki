@@ -22,11 +22,11 @@
     + 1: Full-Time Worker
     + 2: Part-Time Worker
     + 3: Non-Working Adult Age 65+
-    + 4: Non-Working Adult Age <65
+    + 4: Other Non-Working Adult
     + 5: University Student
-    + 6: Child Age 0-4
+    + 6: Grade School Student/Child Age 16+ 
     + 7: Child Age 5-15
-    + 8: High School Student Age 16+
+    + 8: Child Age 0-4
 - **sex**
     + 1: Male
     + 2: Female
