@@ -21,9 +21,9 @@
 - **ptype**
     + 1: Full-Time Worker
     + 2: Part-Time Worker
-    + 3: University Student
+    + 3: Non-Working Adult Age 65+
     + 4: Non-Working Adult Age <65
-    + 5: Non-Working Adult Age 65+
+    + 5: University Student
     + 6: High School Student Age 16+
     + 7: Child Age 5-15
     + 8: Child Age 0-4
